@@ -1,0 +1,417 @@
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	font-family: arial, sans-serif;
+}
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 30px;
+	background: #262931;
+	color: #ffffff;
+}
+.u-name {
+	font-size: 20px;
+	padding-left: 17px;
+}
+.u-name b {
+	color: #127b8e;
+}
+.header i {
+	font-size: 30px;
+	cursor: pointer;
+	color: #fff;
+}
+/*.header i:hover {
+	color: #127b8e;
+}*/
+.header .notification {
+	position: relative;
+	cursor: pointer;
+}
+.header .notification span{
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	background: #C80000;
+	padding: 1px;
+	border-radius: 50%;
+}
+.header .notification:hover i{
+	color: #127b8e;
+}
+/* Ensure the notification dropdown is above all elements */
+.notification-bar {
+    display: none;
+    width: 90%;
+    max-width: 300px;
+    position: absolute;
+    right: 0;
+    background: #eee;
+    padding: 10px;
+    border: 1px solid #5fe2ee;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+    z-index: 10000 !important; /* Ensure notifications stay on top */
+}
+.notification-bar ul li{
+	list-style: none;
+	margin-top: 10px;
+}
+.notification-bar ul li a{
+	text-decoration: none;
+	color: #000;
+}
+
+.notification-bar ul li:nth-child(even){
+	background: #fff;
+}
+.open-notification {
+	display: block;
+}
+/* ✅ Fix: Ensure pie chart doesn't overlap notifications */
+.chart-container {
+    width: 450px;
+    height: 350px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    position: absolute;
+    right: 50px;
+    top: 90px;
+    z-index: 5 !important; /* Lower than notifications */
+}
+.user-p {
+	text-align: center;
+	padding-left: 10px;
+	padding-top: 25px;
+}
+.user-p img {
+	width: 100px;
+	border-radius: 50%;
+}
+.user-p h4 {
+	color: #ccc;
+	padding: 5px 0;
+
+}
+.side-bar {
+	width: 250px;
+	background: #262931;
+	min-height: 100vh;
+	transition: 500ms width;
+}
+.body {
+	display: flex;
+}
+
+
+.side-bar ul {
+	margin-top: 20px;
+	list-style: none;
+}
+.side-bar ul li {
+	font-size: 16px;
+	padding: 15px 0px;
+	padding-left: 20px;
+	transition: 500ms background;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.side-bar ul li:hover {
+	background: #16a9c3;
+}
+
+.side-bar ul li a {
+	text-decoration: none;
+	color: #eee;
+	cursor: pointer;
+	letter-spacing: 1px;
+}
+.side-bar .active a {
+	color: #127b8e !important;
+}
+.side-bar .active a i {
+	color: #127b8e !important;
+}
+.side-bar ul .active:hover {
+	background: transparent;
+}
+.side-bar ul li a i {
+	display: inline-block;
+	padding-right: 10px;
+	font-size: 23px;
+}
+#navbtn {
+	display: inline-block;
+	margin-left: 70px;
+	font-size: 20px;
+	transition: 500ms color;
+}
+#checkbox {
+	display: none;
+}
+#checkbox:checked ~ .body .side-bar {
+	width: 60px;
+}
+#checkbox:checked ~ .body .side-bar .user-p{
+	visibility: hidden;
+}
+#checkbox:checked ~ .body .side-bar a span{
+	display: none;
+}
+
+.login-body {
+	display: flex;
+	background: rgba(0, 0, 0, 0.5);
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	font-family: "Poppins", sans-serif;
+}
+.login-body form {
+	max-width:420px;
+	width: 90%;
+	font-family: "Poppins", sans-serif;
+}
+.section-1 {
+	padding: 30px;
+}
+.section-1 .title {
+    margin-bottom: 10px;
+}
+.section-1 .title a{
+	text-decoration: none;
+	display: inline-block;
+    padding-left: 10px;
+	border: none;
+	background: #00CF22;
+	padding: 10px 15px;
+	color: #fff;
+	font-size: 16px;
+	border-radius: 5px;
+	cursor: pointer;
+	outline: none;
+	transition: background 1s;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+.section-1 .title-2 {
+    margin-bottom: 10px;
+}
+.section-1 .title-2 .btn{
+	text-decoration: none;
+	display: inline-block;
+    padding-left: 10px;
+	border: none;
+	background: #00CF22;
+	padding: 10px 15px;
+	color: #fff;
+	font-size: 16px;
+	border-radius: 5px;
+	cursor: pointer;
+	outline: none;
+	transition: background 1s;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+.section-1 .title-2 .btn:hover{
+	opacity: .6;
+}
+.section-1 .title-2 a{
+	display: inline-block;
+	margin-left: 10px;
+}
+
+
+.section-1 {
+	width: 100%;
+	background: #ffe;
+}
+.section-1 .title a:hover{
+	opacity: .6;
+}
+
+.main-table, .main-table tr, .main-table th, .main-table td {
+  border: 1px solid #aaa;
+  border-collapse: collapse;
+  padding: 7px;
+}
+.main-table {
+	width: 90%;
+	margin-top: 30px;
+}
+
+
+.delete-btn{
+	text-decoration: none;
+	display: inline-block;
+    padding-left: 10px;
+	border: none;
+	background: #E00051;
+	padding: 10px 15px;
+	color: #fff;
+	font-size: 16px;
+	border-radius: 5px;
+	cursor: pointer;
+	outline: none;
+	transition: background 1s;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+.delete-btn:hover{
+	opacity: .6;
+}
+
+.edit-btn{
+	text-decoration: none;
+	display: inline-block;
+    padding-left: 10px;
+	border: none;
+	background: #006CE0;
+	padding: 10px 15px;
+	color: #fff;
+	font-size: 16px;
+	border-radius: 5px;
+	cursor: pointer;
+	outline: none;
+	transition: background 1s;
+	box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+.edit-btn:hover{
+	opacity: .6;
+}
+.form-1 {
+	width: 90%;
+	max-width: 500px;
+}
+.input-holder lable {
+	display: block;
+	margin-bottom: 5px;
+}
+.input-1 {
+	border: 2px solid #ccc;
+	width: 100%;
+	padding: 10px;
+	font-size: 15px;
+	outline: none;
+	border-radius: 5px;
+	display: block;
+}
+
+.input-1:focus{
+	border-color: #555;
+}
+.danger {
+	background: #FF98AA;
+	color: #B20008;
+	padding: 10px;
+	margin-bottom: 10px;
+}
+.success {
+	background: #80CE91;
+	color: #009D22;
+	padding: 10px;
+	margin-bottom: 10px;
+}
+.dashboard {
+	display: flex;
+	max-width: 650px;
+	width: 95%;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+.dashboard-item {
+    background: rgba(255, 255, 255, 0.2); /* Semi-transparent background */
+    color: #fff; /* Default text color */
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.dashboard-item i {
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Custom colors for different items */
+.dashboard-item:nth-child(1) i { background: #ff9800; }  /* Orange */
+.dashboard-item:nth-child(2) i { background: #2196f3; }  /* Blue */
+.dashboard-item:nth-child(3) i { background: #f44336; }  /* Red */
+.dashboard-item:nth-child(4) i { background: #9c27b0; }  /* Purple */
+.dashboard-item:nth-child(5) i { background: #4caf50; }  /* Green */
+.dashboard-item:nth-child(6) i { background: #e91e63; }  /* Pink */
+.dashboard-item:nth-child(7) i { background: #ffc107; }  /* Yellow */
+.dashboard-item:nth-child(8) i { background: #673ab7; }  /* Dark Purple */
+.dashboard-item:nth-child(9) i { background: #3f51b5; }  /* Indigo */
+
+/* Hover effect */
+.dashboard-item:hover {
+    transform: scale(1.05);
+    background: rgb(1, 47, 67);
+}
+.dashboard-item {
+    text-align: center;
+    background: #127b8e;
+    width: 200px;
+    padding: 30px 5px;
+    margin-bottom: 40px;
+}
+.dashboard-item i{
+	display: block;
+    color: #fff;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.dashboard-item span{
+	display: block;
+    color: #fff;
+}
+/* Chart Container */
+/* Default Light Mode (No Change) */
+
+/* Dark Mode Styles */
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .navbar {
+    background-color: #1c1c1c !important;
+}
+
+.dark-mode .btn {
+    background-color: #333 !important;
+    color: white !important;
+    border: 1px solid #555;
+}
+
+.dark-mode .form-control {
+    background-color: #2a2a2a;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark-mode .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.dark-mode #pointsDisplay {
+    color: white;
+}
+.login-heading {
+    color: #ffffff;          /* White or any color you want */
+    font-size: 3px;         /* You can adjust this */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6); /* Optional, for glow effect */
+    margin-bottom: 25px;
+}
